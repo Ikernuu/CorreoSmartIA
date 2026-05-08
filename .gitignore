@@ -1,0 +1,13 @@
+.env
+credentials.json
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
